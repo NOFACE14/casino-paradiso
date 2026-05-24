@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #007BFF;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.pendientes li {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: #333;
+    padding: 10px 0;
+    
+
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+    margin: 30px auto;
+    margin-bottom: 30px;
+    max-width: 800px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #007BFF;
+    text-align: center;
+}
+
+.servicio {
+    margin-bottom: 20px;
+}
+
+.servicio h3 {
+    color: #333;
+}
+
+footer {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 2px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+/* Estilos del encabezado (Th) */
+        th {
+            background-color: #4CAF50; /* Color de fondo verde */
+            color: white; /* Color del texto blanco */
+            padding: 12px;
+            border: 2px solid #4CAF50;
+        }
+
+        /* Estilos de las celdas de datos (Td) */
+        td {
+            padding: 12px;
+            border: 1px solid #ddd; /* Borde gris claro */
+        }
+
+        /* Efecto de color intercalado en las filas para mejorar lectura */
+        tr:nth-child(even) {
+            background-color: #f9f9f9; /* Gris muy suave en filas pares */
+        }
+
+        /* Efecto al pasar el ratón por encima de las filas */
+        tr:hover {
+            background-color: #f1f1f1; 
+        }
